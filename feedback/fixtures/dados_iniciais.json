@@ -1,0 +1,205 @@
+[
+{
+  "model": "feedback.area",
+  "pk": 1,
+  "fields": {
+    "area": "Elétrica"
+  }
+},
+{
+  "model": "feedback.area",
+  "pk": 2,
+  "fields": {
+    "area": "Infraestrutura"
+  }
+},
+{
+  "model": "feedback.area",
+  "pk": 3,
+  "fields": {
+    "area": "Predial"
+  }
+},
+{
+  "model": "feedback.area",
+  "pk": 4,
+  "fields": {
+    "area": "Ensino"
+  }
+},
+{
+  "model": "feedback.area",
+  "pk": 5,
+  "fields": {
+    "area": "Pesquisa"
+  }
+},
+{
+  "model": "feedback.local",
+  "pk": 1,
+  "fields": {
+    "local": "Prédio Informática"
+  }
+},
+{
+  "model": "feedback.local",
+  "pk": 2,
+  "fields": {
+    "local": "Prédio H"
+  }
+},
+{
+  "model": "feedback.local",
+  "pk": 3,
+  "fields": {
+    "local": "Restaurante"
+  }
+},
+{
+  "model": "feedback.status",
+  "pk": 1,
+  "fields": {
+    "status": "Em Andamento"
+  }
+},
+{
+  "model": "feedback.status",
+  "pk": 2,
+  "fields": {
+    "status": "Não Respondida"
+  }
+},
+{
+  "model": "feedback.status",
+  "pk": 3,
+  "fields": {
+    "status": "Não Resolvido"
+  }
+},
+{
+  "model": "feedback.status",
+  "pk": 4,
+  "fields": {
+    "status": "Resolvido"
+  }
+},
+{
+  "model": "feedback.tipo",
+  "pk": 1,
+  "fields": {
+    "tipo": "Resposta Curta"
+  }
+},
+{
+  "model": "feedback.tipo",
+  "pk": 2,
+  "fields": {
+    "tipo": "Resposta Longa"
+  }
+},
+{
+  "model": "feedback.tipo",
+  "pk": 3,
+  "fields": {
+    "tipo": "Única Escolha"
+  }
+},
+{
+  "model": "feedback.tipo",
+  "pk": 4,
+  "fields": {
+    "tipo": "Várias Escolhas"
+  }
+},
+{
+  "model": "feedback.tipo",
+  "pk": 5,
+  "fields": {
+    "tipo": "Dropdown"
+  }
+},
+{
+  "model": "feedback.tipo",
+  "pk": 6,
+  "fields": {
+    "tipo": "Imagem"
+  }
+},
+{
+  "model": "feedback.questionario",
+  "pk": 1,
+  "fields": {
+    "nome": "Col@bore!",
+    "link": "Awqqom6qhhfiEdWOYFDsm7WGX",
+    "link_resposta": "cMN3hGl83uv0MDxRVkB4k38fy"
+  }
+},
+{
+  "model": "feedback.questao",
+  "pk": 2,
+  "fields": {
+    "titulo": "Como você classificaria esse problema:",
+    "tipo": 5,
+    "questionario_id": 1,
+    "area": true,
+    "local": false
+  }
+},
+{
+  "model": "feedback.questao",
+  "pk": 3,
+  "fields": {
+    "titulo": "Selecione o Local:",
+    "tipo": 5,
+    "questionario_id": 1,
+    "area": false,
+    "local": true
+  }
+},
+{
+  "model": "feedback.questao",
+  "pk": 4,
+  "fields": {
+    "titulo": "Detalhe o problema:",
+    "tipo": 2,
+    "questionario_id": 1,
+    "area": false,
+    "local": false
+  }
+},
+{
+  "model": "feedback.questao",
+  "pk": 5,
+  "fields": {
+    "titulo": "Selecione uma Imagem:",
+    "tipo": 6,
+    "questionario_id": 1,
+    "area": false,
+    "local": false
+  }
+},
+{
+  "model": "feedback.usuario",
+  "pk": 1,
+  "fields": {
+    "nome": "teste",
+    "email": "teste@gmail.com"
+  }
+},
+{
+  "model": "feedback.usuario",
+  "pk": 2,
+  "fields": {
+    "nome": "adm",
+    "email": "adm@gmail.com"
+  }
+},
+{
+  "model": "feedback.usuario",
+  "pk": 3,
+  "fields": {
+    "nome": "usuario_comum",
+    "email": "usuario_comum@gmail.com"
+  }
+}
+]
