@@ -1,4 +1,4 @@
-# 📢 Col@bore! — Sistema de Feedback do Câmpus
+# Col@bore! — Sistema de Feedback do Câmpus
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-5.0-092E20?logo=django&logoColor=white)
@@ -8,7 +8,7 @@ Aplicação web em Django para que alunos e servidores relatem problemas de infr
 
 Projeto acadêmico desenvolvido em equipe no IFSULDEMINAS (2024).
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - Formulário de relato com **área**, **local**, descrição e foto do problema
 - **Detecção de relatos repetidos**: ao escolher área e local, o sistema mostra problemas já relatados ali e permite apenas somar mais uma ocorrência, evitando duplicatas
@@ -17,7 +17,7 @@ Projeto acadêmico desenvolvido em equipe no IFSULDEMINAS (2024).
 - Interface dinâmica com requisições AJAX (sem recarregar a página)
 - Áreas, locais e perguntas do formulário configuráveis pelo Django Admin
 
-## 🚀 Como executar
+## Como executar
 
 ```bash
 git clone https://github.com/fabiovaleriano013/projetoF.git
@@ -45,7 +45,7 @@ Em desenvolvimento o projeto funciona sem configuração. Para produção, defin
 | `DJANGO_DEBUG` | `True` ou `False` |
 | `DJANGO_ALLOWED_HOSTS` | Hosts permitidos, separados por vírgula |
 
-## 🗂 Estrutura
+## Estrutura
 
 ```
 projetoF/
@@ -58,7 +58,7 @@ projetoF/
     └── static/
 ```
 
-## 👥 Equipe
+## Equipe
 
 - **Eliandro Souza Júnior** — [@Eriondoro](https://github.com/Eriondoro)
 - **Fábio Valeriano** — [@fabiovaleriano013](https://github.com/fabiovaleriano013)
